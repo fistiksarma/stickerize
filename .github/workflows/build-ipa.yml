@@ -41,7 +41,7 @@ jobs:
           cp -R "$APP" Payload/
           zip -qry Stickerize.ipa Payload
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: Stickerize-ipa
           path: Stickerize.ipa
+          archive: false
